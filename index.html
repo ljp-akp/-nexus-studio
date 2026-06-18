@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>NEXUS STUDIO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#050505;
+font-family:"Noto Serif SC",serif;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+width:900px;
+height:900px;
+background:radial-gradient(circle,
+rgba(255,255,255,.08),
+transparent 70%);
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+pointer-events:none;
+animation:breathe 8s ease-in-out infinite;
+}
+
+@keyframes breathe{
+0%,100%{
+opacity:.3;
+transform:translate(-50%,-50%) scale(1);
+}
+50%{
+opacity:.7;
+transform:translate(-50%,-50%) scale(1.2);
+}
+}
+
+/* NAV */
+
+nav{
+position:fixed;
+top:30px;
+left:50%;
+transform:translateX(-50%);
+width:90%;
+max-width:1400px;
+height:70px;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 30px;
+
+background:rgba(255,255,255,.04);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:100px;
+
+z-index:999;
+}
+
+.logo{
+font-size:18px;
+letter-spacing:8px;
+font-weight:600;
+}
+
+.menu{
+display:flex;
+gap:40px;
+}
+
+.menu a{
+color:rgba(255,255,255,.7);
+text-decoration:none;
+font-size:13px;
+letter-spacing:2px;
+transition:.4s;
+}
+
+.menu a:hover{
+color:white;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+padding:0 8%;
+}
+
+.content{
+max-width:1200px;
+text-align:center;
+z-index:2;
+}
+
+.hero h1{
+
+font-size:clamp(70px,9vw,180px);
+
+line-height:.9;
+
+font-style:italic;
+
+font-weight:700;
+
+letter-spacing:-8px;
+
+text-transform:none;
+}
+
+.hero h1 span{
+display:block;
+}
+
+.desc{
+
+margin:50px auto 0;
+
+max-width:600px;
+
+font-size:17px;
+
+line-height:1.9;
+
+color:rgba(255,255,255,.55);
+
+font-weight:300;
+}
+
+/* center glass */
+
+.orb{
+position:absolute;
+width:600px;
+height:600px;
+border-radius:50%;
+
+background:
+radial-gradient(circle,
+rgba(255,255,255,.12),
+transparent 70%);
+
+filter:blur(30px);
+
+animation:float 10s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-40px);
+}
+}
+
+/* bottom */
+
+.scroll{
+position:absolute;
+bottom:40px;
+left:50%;
+transform:translateX(-50%);
+font-size:12px;
+letter-spacing:5px;
+opacity:.5;
+}
+
+/* SECTION */
+
+.section{
+
+padding:180px 10%;
+}
+
+.section-title{
+
+font-size:70px;
+line-height:1.1;
+
+margin-bottom:50px;
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:30px;
+}
+
+.card{
+
+height:380px;
+
+background:rgba(255,255,255,.03);
+
+border:1px solid rgba(255,255,255,.05);
+
+backdrop-filter:blur(20px);
+
+border-radius:30px;
+
+padding:35px;
+
+transition:.6s;
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border-color:rgba(255,255,255,.15);
+}
+
+.card h3{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.card p{
+color:rgba(255,255,255,.55);
+line-height:1.8;
+}
+
+/* footer */
+
+footer{
+
+padding:120px 10%;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+display:flex;
+justify-content:space-between;
+
+color:rgba(255,255,255,.4);
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:72px;
+letter-spacing:-3px;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.section-title{
+font-size:50px;
+}
+
+.menu{
+display:none;
+}
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">N</div>
+
+<div class="menu">
+<a href="#">WORK</a>
+<a href="#">STUDIO</a>
+<a href="#">VISION</a>
+<a href="#">CONTACT</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="orb"></div>
+
+<div class="content">
+
+<h1>
+<span>未来不是被看见</span>
+<span>而是被设计</span>
+</h1>
+
+<div class="desc">
+我们将概念设计、数字体验与前沿技术融合，
+构建面向下一时代的品牌表达系统。
+</div>
+
+</div>
+
+<div class="scroll">
+SCROLL
+</div>
+
+</section>
+
+<section class="section">
+
+<h2 class="section-title">
+Designing<br>
+Tomorrow
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Concept</h3>
+<p>
+从品牌战略到未来产品语言，
+构建具备长期价值的视觉体系。
+</p>
+</div>
+
+<div class="card">
+<h3>Experience</h3>
+<p>
+通过交互与空间叙事，
+创造沉浸式数字体验。
+</p>
+</div>
+
+<div class="card">
+<h3>Innovation</h3>
+<p>
+探索AI、实时渲染与下一代Web视觉表达。
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div>NEXUS STUDIO</div>
+
+<div>© 2026</div>
+
+</footer>
+
+</body>
+</html>
